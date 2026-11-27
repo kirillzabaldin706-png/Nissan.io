@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Цифровой сервисный мануал 2026 — Nissan Note E11</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+
+  <header class="top">
+    <div class="brand">
+      <span class="logo">NM</span>
+      <span class="brand-name">Note Manual</span>
+    </div>
+    <nav class="nav">
+      <a href="#hero">Главная</a>
+      <a href="pages/engine.html">Двигатель</a>
+      <a href="#sections">Разделы</a>
+      <a href="#about">О проекте</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <div class="badge">
+          <span class="dot"></span>
+          Nissan Note E11 · 2011 · 1.4 CR14DE
+        </div>
+
+        <h1>
+          Цифровой сервисный<br />
+          <span class="accent">мануал 2026</span>
+        </h1>
+
+        <p class="lead">
+          Интерактивные 3D-модели, пошаговые инструкции,
+          моменты затяжки и фотографии — всё в одном
+          современном портале. Официальный технический язык
+          Nissan в удобной цифровой форме.
+        </p>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="pages/engine.html">
+            Перейти к двигателю
+            <span class="arrow">→</span>
+          </a>
+          <a class="btn btn-ghost" href="pages/timing-belt.html">
+            Пример: замена ГРМ
+          </a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16M6 17V5h4v12M14 17V9h4v8"/></svg>
+            <span>8 разделов</span>
+          </div>
+          <div class="stat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+            <span>3D-модели</span>
+          </div>
+          <div class="stat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>Актуальные данные</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="car-frame">
+          <img
+            src="assets/note-e11.jpg"
+            alt="Nissan Note E11 2011 — 3D вид"
+            class="car-img"
+            id="car-img"
+          />
+          <div class="car-hint">Вращайте · Приближайте · Кликайте по точкам</div>
+          <div class="hotspot hs1" data-tip="Двигатель 1.4 CR14DE" title="Двигатель"></div>
+          <div class="hotspot hs2" data-tip="Передняя подвеска" title="Подвеска"></div>
+          <div class="hotspot hs3" data-tip="Тормозная система" title="Тормоза"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTIONS -->
+    <section class="sections" id="sections">
+      <h2>Разделы мануала</h2>
+      <p class="sec-lead">Выберите узел — откроется пошаговая инструкция с моментами и схемами.</p>
+      <div class="grid">
+        <a class="card" href="pages/engine.html">
+          <div class="card-ico">⚙️</div>
+          <h3>Двигатель CR14DE</h3>
+          <p>ГРМ, ГБЦ, масло, свечи, ремни</p>
+        </a>
+        <a class="card" href="pages/timing-belt.html">
+          <div class="card-ico">🔗</div>
+          <h3>Замена ГРМ</h3>
+          <p>Пошагово · метки · моменты затяжки</p>
+        </a>
+        <a class="card" href="#">
+          <div class="card-ico">🛑</div>
+          <h3>Тормоза</h3>
+          <p>Колодки, диски, суппорты, жидкость</p>
+        </a>
+        <a class="card" href="#">
+          <div class="card-ico">🛞</div>
+          <h3>Подвеска</h3>
+          <p>Стойки, сайлентблоки, развал</p>
+        </a>
+        <a class="card" href="#">
+          <div class="card-ico">🔌</div>
+          <h3>Электрика</h3>
+          <p>Предохранители, схемы, датчики</p>
+        </a>
+        <a class="card" href="#">
+          <div class="card-ico">❄️</div>
+          <h3>Охлаждение</h3>
+          <p>Радиатор, термостат, помпа</p>
+        </a>
+        <a class="card" href="#">
+          <div class="card-ico">🔧</div>
+          <h3>Трансмиссия</h3>
+          <p>Сцепление, КПП, приводы</p>
+        </a>
+        <a class="card" href="#">
+          <div class="card-ico">📋</div>
+          <h3>Регламент ТО</h3>
+          <p>Интервалы, объёмы, допуски</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-box">
+        <h2>О проекте</h2>
+        <p>
+          Портал собирает технические данные по Nissan Note E11 (2011, двигатель 1.4 CR14DE)
+          в удобном цифровом виде: разделы, инструкции, 3D-ориентиры и актуальные моменты затяжки.
+          Не замена официальному дилерскому руководству — рабочий инструмент для сервиса и владельца.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Note Manual 2026 · Nissan Note E11 · CR14DE</span>
+    <span>Только для ознакомления</span>
+  </footer>
+
+  <div class="tip" id="tip"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
